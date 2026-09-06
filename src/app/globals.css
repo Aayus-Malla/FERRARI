@@ -1,0 +1,460 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* This background is for your new website */
+/* background: radial-gradient(circle, #0f23fa 0%, #0f85fa 50%, #0fe7fa 100%); */
+
+/* navbar parts */
+@media (max-width: 767px){
+
+  .navbar-toggler{
+    margin-bottom: 6px;
+  }
+
+  .navbar-toggler:focus{
+    box-shadow: none;
+  }
+
+  .navbar-brand img {
+    vertical-align: baseline !important; 
+    width: 30;
+  }
+
+  .mintu{
+    text-align: center;
+    margin-top: 20px;
+  }
+}
+
+.mintu{
+  font-family: "Orbitron", sans-serif;
+  font-size: 1rem;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.mintu1 span{
+  color: #72152D;
+  font-weight: bold;
+}
+
+.nav-link:hover{
+  color: #000000;
+  border-radius: 5px;
+  background: linear-gradient(to right, #F5F5F5 0%, #F5F5F5 60%, #F5F5F5 100%);
+}
+
+.navbar-nav .nav-link.active{
+  color: #F0E4E3;
+  border-radius: 5px;
+  /* background: linear-gradient(to right, #111111 0%, #111111 60%, #000000 100%); */
+  background: #72152D;
+}
+
+.mintu1 a{
+  font-size: 1.3rem;
+  font-family: "Source Code Pro", monospace;
+}
+
+.site-navbar{
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+.awesome{
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  border-radius: 2px;
+}
+
+body{
+  background: linear-gradient(to right, #F3E8D3 0%, #F3E8D3 60%, #72152D 100%);
+}
+
+.a1 img{
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.ab1 img{
+  width: 100%;
+  height: 585px;
+  object-fit: cover;
+}
+
+.b1 img{
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.b2 img{
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* b container parts */
+@media (max-width: 767px){
+  .b1{
+    margin-bottom: 20px;
+  }
+}
+
+/* love 5 container parts */
+.footer{
+    width: 98%;
+    margin-left: auto;
+    margin-right: auto;
+    background: black;
+    border-radius: 5px;
+}
+
+.futer1 p{
+    font-size: 0.9rem;
+}
+
+.for-flex img{
+    width: 25px;
+    height: 25px;
+}
+
+.for-flex{
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.futer p{
+    opacity: 60%; 
+}
+
+/* sports car parts */
+@media (min-width: 768px) {
+    .gallery-row {
+        height: 500px;
+    }
+}
+
+.gallery-item {
+    height: 100%;
+    overflow: hidden;
+}
+
+.gallery-item img {
+    object-fit: cover; 
+    display: block;
+}
+
+.top-right {
+    height: 50%;
+}
+
+@media (max-width: 767px) {
+    .gallery-row {
+        height: auto;
+    }
+    .gallery-item img {
+        height: 250px; 
+    }
+}
+
+.s2{
+  text-align: center;
+}
+
+/* love 2 container parts  */
+.product-image,
+.box2 img{
+    width: 100%;
+    height: 300px;
+    transition: all linear 300ms;
+    object-fit: cover;
+    display: block;
+}
+
+.product-image {
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.box2:hover img{
+    transform: scale(1.25);
+}
+
+.box2{
+    overflow: hidden;
+}
+
+.box1{
+    /* border: 1px solid rgb(244, 244, 244, 0.1); */
+    transition: all 0.5s ease-in-out;
+    background: #72152D;
+}
+
+.box1:hover{
+    transition: all linear 300ms; 
+    box-shadow: 0 0 10px #F0EBE3;
+    transform: scale(1.05);
+}
+
+/* .box4{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+} */
+
+.box3{
+    color: white;
+}
+
+.box4 a{
+    background: #F0EBE3;
+    color: #84172C;
+    border: white;
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.box4 a:hover{
+    /* background: #111111; */
+    background: linear-gradient(90deg, #cbafca 0%, #a3667c 50%, #d4b5ba 100%);
+}
+
+.box5{
+    text-align: center;
+    font-family: "Source Code Pro", monospace;
+}
+
+h3{
+  font-size: 1.1rem;
+}
+
+.n-me img{
+   transition: all linear 300ms;
+}
+
+.n-me img:hover{
+    transform: scale(1.25);
+}
+
+.n-me{
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.collection-card {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+@media (min-width: 768px) {
+    .collection-card {
+        height: 580px; 
+    }
+}
+
+.collection-card img {
+    object-fit: cover;
+}
+
+.c2 p{
+  font-size: 1rem;
+}
+
+.c3{
+  font-size: 1.7rem;
+}
+
+.c2{
+  text-align: center;
+}
+
+.gallery-img {
+    aspect-ratio: 4 / 3; 
+    object-fit: cover; 
+    width: 100%;
+    height: auto;
+}
+
+.c5a img{
+  transition: all linear 300ms;
+}
+
+.c5a img:hover{
+  transform: scale(1.25);
+}
+
+.c5a{
+  overflow: hidden;
+}
+
+.c2 span{
+  color: #72152D;
+  border-bottom: 1px solid #72152D;
+}
+
+/* Experiences parts */
+.e1{
+  text-align: center;
+}
+
+.e2{
+  font-size: 2.5rem;
+}
+
+.e1 p{
+  font-size: 1.1rem;
+  letter-spacing: 5;
+}
+
+.e2 span{
+  color: #72152D;
+}
+
+@media (max-width: 767px){
+  .ea2{
+    padding-left: 2%;
+  }
+
+  .ea3{
+    margin-bottom: 15px;
+  }
+}
+
+.ea3 img{
+  object-fit: cover;
+  width: 100% !important;
+  height: 100% !important;
+  transition: all linear 300ms;
+}
+
+.ea3 img:hover{
+  transform: scale(1.25);
+}
+
+.ea3{
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 0 2px #72152D;
+}
+
+@media (max-width: 767px){
+  .ea3{
+    height: 210px;
+  }
+}
+
+/* aboutus container parts */
+.about1 img{
+  object-fit: cover;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.about1{
+  position: relative;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+@media (max-width: 767px){
+  .about1{
+    height: 210px;
+  }
+}
+
+.cb3{
+  font-size: 1.7rem;
+}
+
+.cb3 span{
+  color: #72152D;
+  border-bottom: 2px solid #72152D;
+}
+
+.story2{
+  border-bottom: 1px solid #72152D;
+  width: fit-content;
+  font-size: 1.2rem;
+}
+
+.about-my1 img{
+  object-fit: cover;
+  width: 100% !important;
+  height: 100% !important;
+  transition: all linear 300ms;
+}
+
+.about-my1 img:hover{
+  transform: scale(1.25);
+}
+
+.about-my1{
+  position: relative;
+  width: 100%;
+  height: 485px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+@media (max-width: 767px){
+  .about-my1{
+    height: 250px;
+  }
+
+  .about-my3{
+    text-align: center;
+  }
+}
+
+.about-my3{
+  font-size: 1.5rem;
+}
+
+.about-mei2{
+  font-size: 1.7rem;
+  text-align: center;
+  color: #72152D;
+}
+
+.about-mine1 img{
+  object-fit: cover;
+  width: 100% !important;
+  height: 100% !important;
+  transition: all linear 300ms;
+}
+
+.about-mine1 img:hover{
+  transform: scale(1.25);
+}
+
+.about-mine1{
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 0 5px white;
+}
+
+@media (max-width: 767px){
+  .about-mine1{
+    height: 210px;
+  }
+}
