@@ -1,7 +1,7 @@
 export const perfumeData = {
   "Laferrari": {
     subtitle: "V12 ENGINE",
-    image: "/v13.jpg",
+    image: "/v13.webp",
     width: 400,
     height: 300,
     title: "LA FERRARI",
@@ -10,7 +10,7 @@ export const perfumeData = {
   },
   "Ferrarispider": {
     subtitle: "V8 ENGINE",
-    image: "/v8.jpg",
+    image: "/v8.webp",
     width: 400,
     height: 300,
     title: "FERRARI SPIDER 448",
@@ -19,16 +19,17 @@ export const perfumeData = {
   },
   "Ferrariurgo": {
     subtitle: "HYBRID",
-    image: "/hybrid.jpg",
+    image: "/hybrid.webp",
     width: 400,
     height: 300,
+    objectPosition: "center 75%",
     title: "FERRARI URGO",
     price: "$ 8M",
     description: "1000hp, 6.3L V12, 0-100mph in 1s, Top Speed 600mph, Hybrid Powertrain, Transmission 8, Limited Production of 99 Units",
   },
   "Ferraripurosangue": {
     subtitle: "FAMILY SUV",
-    image: "/purgo.jpg",
+    image: "/purgo.webp",
     width: 400,
     height: 300,
     title: "FERRARI PUROSANGUE",
@@ -37,7 +38,7 @@ export const perfumeData = {
   },
   "FerrariF1": {
     subtitle: "F1 RACING",
-    image: "/nf1.jpeg",
+    image: "/nf1.webp",
     width: 400,
     height: 300,
     title: "FERRARI F1",
@@ -46,7 +47,7 @@ export const perfumeData = {
   },
   "FerrariCilindri": {
     subtitle: "V12 ENGINE",
-    image: "/show.jpeg",
+    image: "/show.webp",
     width: 400,
     height: 300,
     title: "FERRARI CILINDRI",

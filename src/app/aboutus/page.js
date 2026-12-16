@@ -1,53 +1,99 @@
-'use client';
+'use client'
+
 import Navbar from '../components/Navbar';
-import Image from 'next/image';
+import SkeletonImage from '../components/SkeletonImage';
+import {motion} from 'motion/react';
 
 export default function AboutUs(){
     return(
        <>
        <Navbar/>
 
-       <div className='about'>
-        <div className='row g-1'>
-            <div className='col-md-6'>
+        <motion.div
+        initial={{ opacity: 0, y: 100 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.1, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }} 
+        className='about'>
+            <div className='row g-1'>
+                <div className='col-md-6'>
                 <div className='about1'>
-                    <Image src='/about1.jpeg' alt='' fill loading='lazy'/>
+                    <SkeletonImage
+                    src='/about1.webp'
+                    alt=''
+                    fill
+                    sizes='(max-width: 767px) 100vw, 50vw'
+                    style={{ objectFit: 'cover' }}
+                    loading='eager'
+                    />
+                </div>
+                </div>
+
+                <div className='col-md-3'>
+                <div className='about1'>
+                    <SkeletonImage
+                    src='/about2.webp'
+                    alt=''
+                    fill
+                    sizes='(max-width: 767px) 100vw, 25vw'
+                    style={{ objectFit: 'cover' }}
+                    loading='lazy'
+                    />
+                </div>
+                </div>
+
+                <div className='col-md-3 mb-1'>
+                <div className='about1'>
+                    <SkeletonImage
+                    src='/about3.webp'
+                    alt=''
+                    fill
+                    sizes='(max-width: 767px) 100vw, 25vw'
+                    style={{ objectFit: 'cover' }}
+                    loading='lazy'
+                    />
+                </div>
                 </div>
             </div>
 
-            <div className='col-md-3'>
+            <div className='row g-1'>
+                <div className='col-md-3'>
                 <div className='about1'>
-                    <Image src='/about2.jpeg' alt='' fill loading='lazy'/>
+                    <SkeletonImage
+                    src='/about4.webp'
+                    alt=''
+                    fill
+                    sizes='(max-width: 767px) 100vw, 25vw'
+                    style={{ objectFit: 'cover' }}
+                    loading='lazy'
+                    />
                 </div>
-            </div>
+                </div>
 
-            <div className='col-md-3 mb-1'>
+                <div className='col-md-3'>
                 <div className='about1'>
-                    <Image src='/about3.jpeg' alt='' fill loading='lazy'/>
+                    <SkeletonImage
+                    src='/about6.webp'
+                    alt=''
+                    fill
+                    sizes='(max-width: 767px) 100vw, 25vw'
+                    style={{ objectFit: 'cover' }}
+                    loading='lazy'
+                    />
                 </div>
-            </div>
-        </div>
+                </div>
 
-        <div className='row g-1'>
-            <div className='col-md-3'>
+                <div className='col-md-6'>
                 <div className='about1'>
-                    <Image src='/about4.jpeg' alt='' fill loading='lazy'/>
+                    <SkeletonImage
+                    src='/about5.webp'
+                    alt=''
+                    fill
+                    sizes='(max-width: 767px) 100vw, 50vw'
+                    style={{ objectFit: 'cover' }}
+                    loading='lazy'
+                    />
+                </div>
                 </div>
             </div>
-
-            <div className='col-md-3'>
-                <div className='about1'>
-                    <Image src='/about6.jpeg' alt='' fill loading='lazy'/>
-                </div>
-            </div>
-
-            <div className='col-md-6'>
-                <div className='about1'>
-                    <Image src='/about5.jpeg' alt='' fill loading='lazy'/>
-                </div>
-            </div>
-        </div>
-       </div>
+        </motion.div>
 
         <div className='c1 container mt-5 mb-0'>
             <div className='row'>
@@ -125,7 +171,14 @@ export default function AboutUs(){
             <div className='row'>
                 <div className='col-md-6'>
                     <div className='about-my1'>
-                        <Image src='/about3.jpeg' alt='' fill loading='lazy'/>
+                        <SkeletonImage
+                        src='/about3.webp'
+                        alt=''
+                        fill
+                        sizes='(max-width: 767px) 100vw, 25vw'
+                        style={{ objectFit: 'cover' }}
+                        loading='lazy'
+                        />
                     </div>
                 </div>
 
@@ -156,9 +209,11 @@ export default function AboutUs(){
         <div className='about-mine container mb-5'>
             <div className='row'>
                 <div className='col-md-12'>
-                    <div className='about-mine1'>
-                       <Image src='/racing1.jpeg' alt='' fill    loading='lazy'/>
-                    </div>
+                    <motion.div 
+                    initial={{ opacity: 0, y: 100 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.1, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+                    className='about-mine1'>
+                       <SkeletonImage src='/racing1.webp' alt='' fill loading='eager'/>
+                    </motion.div>
                 </div>
             </div>
         </div>
@@ -185,7 +240,9 @@ export default function AboutUs(){
             </div>
         </div>
 
-        <div className="love5 mt-5 mb-1 container-fluid p-0" style={{     backgroundColor: 'black', fontFamily: 'Orbitron, sans-serif',     fontSize: '0.8rem'}}>
+        <motion.div
+        initial={{ opacity: 0, y: 100 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.1, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }} 
+        className="love5 mt-5 mb-1 container-fluid p-0" style={{     backgroundColor: 'black', fontFamily: 'Orbitron, sans-serif',     fontSize: '0.8rem'}}>
             <div className="footer">
                 <div className='c container'>
                     <div className="row">
@@ -237,7 +294,7 @@ export default function AboutUs(){
                     </div> 
                 </div> 
             </div>  
-        </div> 
+        </motion.div> 
        </>
     )
 }

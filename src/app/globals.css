@@ -71,35 +71,10 @@
   border-radius: 2px;
 }
 
+html,
 body{
   background: linear-gradient(to right, #F3E8D3 0%, #F3E8D3 60%, #72152D 100%);
-}
-
-.a1 img{
-  width: 100%;
-  height: 400px;
-  object-fit: cover;
-  border-radius: 20px;
-}
-
-.ab1 img{
-  width: 100%;
-  height: 585px;
-  object-fit: cover;
-}
-
-.b1 img{
-  width: 100%;
-  height: 400px;
-  object-fit: cover;
-  border-radius: 20px;
-}
-
-.b2 img{
-  width: 100%;
-  height: 400px;
-  object-fit: cover;
-  border-radius: 20px;
+  overflow-x: clip;
 }
 
 /* b container parts */
@@ -176,7 +151,7 @@ body{
 .box2 img{
     width: 100%;
     height: 300px;
-    transition: all linear 300ms;
+    transition: all linear 300ms !important;
     object-fit: cover;
     display: block;
 }
@@ -187,7 +162,7 @@ body{
 }
 
 .box2:hover img{
-    transform: scale(1.25);
+    transform: scale(1.25) !important;
 }
 
 .box2{
@@ -196,14 +171,14 @@ body{
 
 .box1{
     /* border: 1px solid rgb(244, 244, 244, 0.1); */
-    transition: all 0.5s ease-in-out;
+    transition: all 0.5s ease-in-out !important;
     background: #72152D;
 }
 
 .box1:hover{
-    transition: all linear 300ms; 
+    transition: all linear 300ms !important; 
     box-shadow: 0 0 10px #F0EBE3;
-    transform: scale(1.05);
+    transform: scale(1.05) !important;
 }
 
 /* .box4{
@@ -240,11 +215,11 @@ h3{
 }
 
 .n-me img{
-   transition: all linear 300ms;
+   transition: all linear 300ms !important;
 }
 
 .n-me img:hover{
-    transform: scale(1.25);
+    transform: scale(1.25) !important;
 }
 
 .n-me{
@@ -289,11 +264,11 @@ h3{
 }
 
 .c5a img{
-  transition: all linear 300ms;
+  transition: all linear 300ms !important;
 }
 
 .c5a img:hover{
-  transform: scale(1.25);
+  transform: scale(1.25) !important;
 }
 
 .c5a{
@@ -337,11 +312,11 @@ h3{
   object-fit: cover;
   width: 100% !important;
   height: 100% !important;
-  transition: all linear 300ms;
+  transition: all linear 300ms !important;
 }
 
 .ea3 img:hover{
-  transform: scale(1.25);
+  transform: scale(1.25) !important;
 }
 
 .ea3{
@@ -398,11 +373,11 @@ h3{
   object-fit: cover;
   width: 100% !important;
   height: 100% !important;
-  transition: all linear 300ms;
+  transition: all linear 300ms !important;
 }
 
 .about-my1 img:hover{
-  transform: scale(1.25);
+  transform: scale(1.25) !important;
 }
 
 .about-my1{
@@ -437,11 +412,11 @@ h3{
   object-fit: cover;
   width: 100% !important;
   height: 100% !important;
-  transition: all linear 300ms;
+  transition: all linear 300ms !important;
 }
 
 .about-mine1 img:hover{
-  transform: scale(1.25);
+  transform: scale(1.25) !important;
 }
 
 .about-mine1{

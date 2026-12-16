@@ -3,6 +3,7 @@
 import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
+import {motion} from 'motion/react';
 
 export default function Navbar(){
    const pathname = usePathname();
@@ -10,7 +11,11 @@ export default function Navbar(){
   return(
     <>
     <div className='site-navbar'>
-            <nav className="awesome navbar navbar-expand-lg" style={{background: 'linear-gradient(to right, #F3E8D3 0%, #F3E8D3 60%, #72152D 100%)'}}>
+            <motion.nav 
+            initial={{ opacity: 0, y: -120 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 1.1, ease: 'easeOut' }}
+            className="awesome navbar navbar-expand-lg" style={{background: 'linear-gradient(to right, #F3E8D3 0%, #F3E8D3 60%, #72152D 100%)'}}>
                 <div className="container-fluid">
                   <Link className="navbar-brand" href="/">
                     <Image 
@@ -44,7 +49,7 @@ export default function Navbar(){
                     </ul>
                   </div>
                 </div>
-            </nav>
+            </motion.nav>
           {/* </div>
         </div>
       </div> */}

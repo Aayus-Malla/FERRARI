@@ -1,6 +1,8 @@
-'use client';
-import Image from 'next/image'
+'use client'
+
 import { useEffect, useRef } from "react";
+import SkeletonImage from '../components/SkeletonImage';
+import {motion} from 'motion/react';
 
 export default function Homepage(){
     //ai code
@@ -22,34 +24,84 @@ export default function Homepage(){
 
     return(
         <>
-            <div className="ab1">
-                <div ref={carouselRef} id="carouselExampleAutoplaying" className="carousel slide" data-bs-ride="carousel" data-bs-interval="1000">
+            <motion.div
+            initial={{ opacity: 0, y: 150 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.2, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+             className="ab1">
+                <div
+                    ref={carouselRef}
+                    id="carouselExampleAutoplaying"
+                    className="carousel slide"
+                    data-bs-ride="carousel"
+                >
                     <div className="carousel-inner">
-                        <div className="carousel-item active">
-                        <img src="/hero2.jpg" className="d-block w-100" alt="..."/>
-                        </div>
-                        <div className="carousel-item">
-                        <img src="/hero6.jpg" className="d-block w-100" alt="..."/>
-                        </div>
-                        <div className="carousel-item">
-                        <img src="/hero3.jpg" className="d-block w-100" alt="..."/>
-                        </div>
+                    <div
+                        className="carousel-item active"
+                        style={{ position: 'relative', width: '100%', height: '583px' }}
+                    >
+                        <SkeletonImage
+                        src="/hero2.webp"
+                        fill
+                        style={{ objectFit: 'cover' }}
+                        sizes="(min-width: 0px) 100vw"
+                        loading="eager"
+                        alt="..."
+                        />
+                    </div>
+
+                    <div
+                        className="carousel-item"
+                        style={{ position: 'relative', width: '100%', height: '583px' }}
+                    >
+                        <SkeletonImage
+                        src="/hero6.webp"
+                        fill
+                        style={{ objectFit: 'cover' }}
+                        sizes="(min-width: 0px) 100vw"
+                        loading="eager"
+                        alt="..."
+                        />
+                    </div>
+
+                    <div
+                        className="carousel-item"
+                        style={{ position: 'relative', width: '100%', height: '583px' }}
+                    >
+                        <SkeletonImage
+                        src="/hero3.webp"
+                        fill
+                        style={{ objectFit: 'cover' }}
+                        sizes="(min-width: 0px) 100vw"
+                        loading="eager"
+                        alt="..."
+                        />
+                    </div>
                     </div>
                 </div>
-            </div>
+            </motion.div>
 
             <div className='a container mt-5'>
                 <div className='row align-items-center'>
                     <div className='col-md-6'>
-                        <div className='a2'>
+                        <motion.div
+                        initial={{ opacity: 0, x: -120 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+                         className='a2'>
                             <h1 style={{fontFamily: 'Orbitron, sans-serif'}}>Welcome to Ferrari</h1>
                             <p className='mt-4 fw-bold' style={{fontFamily: 'Gruppo, sans-serif'}}>Experience the thrill of driving a Ferrari, where precision engineering meets unparalleled performance. Our collection of luxury sports cars is designed to ignite your passion for speed and style. Discover the perfect blend of power, elegance, and innovation that defines the Ferrari legacy.</p>
-                        </div>
+                        </motion.div>
                     </div>
                     <div className='col-md-6'>
-                        <div className='a1 mb-2'>
-                           <Image src="/ferrari.jpg" alt="Ferrari" className='img-fluid' width={400} height={300} loading="lazy"/>
-                        </div>
+                        <motion.div
+                        initial={{ opacity: 0, x: 120 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+                         className="mb-2" style={{ position: 'relative', width: '100%', height: '400px', borderRadius: '10px' }}>
+                            <SkeletonImage
+                                src="/ferrari.webp"
+                                alt="Ferrari"
+                                fill
+                                loading='eager'
+                                sizes="(max-width: 768px) 100vw, (max-width: 992px) 50vw, 33vw"
+                                style={{ objectFit: 'cover' }}
+                            />
+                        </motion.div>
                     </div>
                 </div>
             </div>
@@ -57,20 +109,28 @@ export default function Homepage(){
             <div className='b container mt-5 mb-3'>
                 <div className='row'>
                     <div className='col-md-6'>
-                        <div className='b1'>
-                           <Image src="/f1.jpg" alt="Ferrari" className='img-fluid' width={400} height={300} loading="lazy"/>
-                        </div>
+                        <motion.div
+                        initial={{ opacity: 0, x: -120 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+                         className='b1' style={{ position: 'relative', width: '100%', height: '400px', borderRadius: '10px' }}>
+                           <SkeletonImage src="/f1.webp" alt="Ferrari" className='img-fluid' fill
+                        style={{ objectFit: 'cover' }} sizes="(max-width: 768px) 100vw, 50vw" loading="eager"/>
+                        </motion.div>
                     </div>
 
                     <div className='col-md-6'>
-                        <div className='b2'>
-                            <Image src="/f2.jpg" alt="Ferrari" className='img-fluid' width={400} height={300} loading="lazy"/>
-                        </div>
+                        <motion.div
+                        initial={{ opacity: 0, x: 120 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+                         className='b2' style={{ position: 'relative', width: '100%', height: '400px', borderRadius: '10px' }}>
+                            <SkeletonImage src="/f2.webp" alt="Ferrari" className='img-fluid' fill
+                        style={{ objectFit: 'cover' }} sizes="(max-width: 768px) 100vw, 50vw" loading="lazy"/>
+                        </motion.div>
                     </div>
                 </div>
             </div>
 
-        <div className="love5 mt-5 mb-1 container-fluid p-0" style={{ backgroundColor: 'black', fontFamily: 'Orbitron, sans-serif', fontSize: '0.8rem'}}>
+        <motion.div 
+        initial={{ opacity: 0, y: 100 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.1, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+        className="love5 mt-5 mb-1 container-fluid p-0" style={{ backgroundColor: 'black', fontFamily: 'Orbitron, sans-serif', fontSize: '0.8rem'}}>
             <div className="footer">
                 <div className='c container'>
                     <div className="row">
@@ -122,7 +182,7 @@ export default function Homepage(){
                     </div> 
                 </div> 
             </div>  
-        </div> 
+        </motion.div> 
         </>
     )
 }
