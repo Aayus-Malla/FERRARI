@@ -74,6 +74,7 @@
 html,
 body{
   background: linear-gradient(to right, #F3E8D3 0%, #F3E8D3 60%, #72152D 100%);
+  /* background-color: #1f0b10; */
   overflow-x: clip;
 }
 
