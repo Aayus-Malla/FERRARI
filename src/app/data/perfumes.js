@@ -29,7 +29,7 @@ export const perfumeData = {
   },
   "Ferraripurosangue": {
     subtitle: "FAMILY SUV",
-    image: "/purgo.webp",
+    image: "/j8.webp",
     width: 400,
     height: 300,
     title: "FERRARI PUROSANGUE",
