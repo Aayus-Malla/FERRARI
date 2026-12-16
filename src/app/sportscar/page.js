@@ -3,16 +3,15 @@
 import Navbar from '../components/Navbar';
 import Link from 'next/link';
 import SkeletonImage from '../components/SkeletonImage';
-import {motion} from 'motion/react';
+import { motion } from 'motion/react';
 
 export default function sportscar() {
     return (
         <>
             <Navbar />
 
-            <motion.div
-            initial={{ opacity: 0, y: 100 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.1, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }} 
-            className='sports-car container-fluid p-0'>
+            {/* Render hero immediately without initial opacity: 0 */}
+            <div className='sports-car container-fluid p-0'>
                 <div className='row g-0 align-items-stretch gallery-row'>
                     <div className="col-md-8">
                         <div className="gallery-item main-img">
@@ -46,7 +45,7 @@ export default function sportscar() {
                                         src='/c2.webp'
                                         alt='red car'
                                         className='img-fluid w-100 h-100'
-                                        loading="lazy"
+                                        loading="eager"
                                         width={400}
                                         height={300}
                                     />
@@ -58,7 +57,7 @@ export default function sportscar() {
                                         src='/c3.webp'
                                         alt='logo'
                                         className='img-fluid w-100 h-100'
-                                        loading="lazy"
+                                        loading="eager"
                                         width={400}
                                         height={300}
                                     />
@@ -67,14 +66,12 @@ export default function sportscar() {
                         </div>
                     </div>
                 </div>
-            </motion.div>
+            </div>
 
-            <div
-             className='s1 container mt-5 mb-0'>
+            <div className='s1 container mt-5 mb-0'>
                 <div className='row'>
                     <div className='col-md-12'>
-                        <div
-                            className='s2'>
+                        <div className='s2'>
                             <h2 style={{ fontFamily: 'Orbitron, sans-serif', color: '#72152D' }}>THE ART OF PERFORMANCE</h2>
                             <p style={{ fontFamily: 'Space Grotesk, sans-serif', opacity: '70%' }}>
                                 Discover Ferrari's latest generation of sports cars
@@ -86,202 +83,62 @@ export default function sportscar() {
 
             <div className="love2 container mb-5">
                 <div className="row">
-                    <div className="col-md-4">
-                        <div
-                         className="box1 mt-4 rounded-top">
-                            <div className="box2 rounded-top" style={{ position: 'relative', width: '100%', height: '260px', overflow: 'hidden' }}>
-                                <SkeletonImage
-                                    src="/v13.webp"
-                                    alt="LA FERRARI"
-                                    fill
-                                    sizes="(max-width: 767px) 100vw, 33vw"
-                                    style={{ objectFit: 'cover' }}
-                                    loading="lazy"
-                                />
-                            </div>
-
-                            <div className="box5 mt-4">
-                                <h3 className="text text-light mx-3" style={{ fontFamily: 'Orbitron, sans-serif' }}>
-                                    LA FERRARI
-                                </h3>
-                            </div>
-
-                            <div className="box4">
-                                <Link
-                                    href="/details/Laferrari"
-                                    className="btn btn-outline-primary mx-2 mb-3 fs-6 mt-3"
-                                    style={{ fontFamily: 'Space Grotesk, sans-serif' }}
+                    {[
+                        { src: "/v13.webp", alt: "LA FERRARI", href: "/details/Laferrari" },
+                        { src: "/v8.webp", alt: "FERRARI SPIDER 448", href: "/details/Ferrarispider" },
+                        { src: "/hybrid.webp", alt: "FERRARI URGO", href: "/details/Ferrariurgo" },
+                        { src: "/purgo.webp", alt: "FERRARI PUROSANGUE", href: "/details/Ferraripurosangue" },
+                        { src: "/nf1.webp", alt: "FERRARI F1", href: "/details/FerrariF1" },
+                        { src: "/show.webp", alt: "FERRARI CILINDRI", href: "/details/FerrariCilindri" },
+                    ].map((car) => (
+                        <div className="col-md-4" key={car.href}>
+                            <div className="box1 mt-4 rounded-top">
+                                <div
+                                    className="box2 rounded-top"
+                                    style={{
+                                        position: 'relative',
+                                        width: '100%',
+                                        height: '260px',
+                                        overflow: 'hidden',
+                                        backgroundColor: '#1f0b10', // prevents white flash behind image
+                                    }}
                                 >
-                                    Specifications
-                                </Link>
+                                    <SkeletonImage
+                                        src={car.src}
+                                        alt={car.alt}
+                                        fill
+                                        sizes="(max-width: 767px) 100vw, 33vw"
+                                        style={{ objectFit: 'cover' }}
+                                        loading="lazy"
+                                    />
+                                </div>
+
+                                <div className="box5 mt-4">
+                                    <h3 className="text text-light mx-3" style={{ fontFamily: 'Orbitron, sans-serif' }}>
+                                        {car.alt}
+                                    </h3>
+                                </div>
+
+                                <div className="box4">
+                                    <Link
+                                        href={car.href}
+                                        className="btn btn-outline-primary mx-2 mb-3 fs-6 mt-3"
+                                        style={{ fontFamily: 'Space Grotesk, sans-serif' }}
+                                    >
+                                        Specifications
+                                    </Link>
+                                </div>
                             </div>
                         </div>
-                    </div>
-
-                    <div className="col-md-4">
-                        <div
-                         className="box1 mt-4 rounded-top">
-                            <div className="box2 rounded-top" style={{ position: 'relative', width: '100%', height: '260px', overflow: 'hidden' }}>
-                                <SkeletonImage
-                                    src="/v8.webp"
-                                    alt="FERRARI SPIDER 448"
-                                    fill
-                                    sizes="(max-width: 767px) 100vw, 33vw"
-                                    style={{ objectFit: 'cover' }}
-                                    loading="eager"
-                                />
-                            </div>
-
-                            <div className="box5 mt-4">
-                                <h3 className="text text-light mx-3" style={{ fontFamily: 'Orbitron, sans-serif' }}>
-                                    FERRARI SPIDER 448
-                                </h3>
-                            </div>
-
-                            <div className="box4">
-                                <Link
-                                    href="/details/Ferrarispider"
-                                    className="btn btn-outline-primary mx-2 mb-3 fs-6 mt-3"
-                                    style={{ fontFamily: 'Space Grotesk, sans-serif' }}
-                                >
-                                    Specifications
-                                </Link>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div className="col-md-4">
-                        <div
-                         className="box1 mt-4 rounded-top">
-                            <div className="box2 rounded-top" style={{ position: 'relative', width: '100%', height: '260px', overflow: 'hidden' }}>
-                                <SkeletonImage
-                                    src="/hybrid.webp"
-                                    alt="FERRARI URGO"
-                                    fill
-                                    sizes="(max-width: 767px) 100vw, 33vw"
-                                    style={{ objectFit: 'cover' }}
-                                    loading="eager"
-                                />
-                            </div>
-
-                            <div className="box5 mt-4">
-                                <h3 className="text text-light mx-3" style={{ fontFamily: 'Orbitron, sans-serif' }}>
-                                    FERRARI URGO
-                                </h3>
-                            </div>
-
-                            <div className="box4">
-                                <Link
-                                    href="/details/Ferrariurgo"
-                                    className="btn btn-outline-primary mx-2 mb-3 fs-6 mt-3"
-                                    style={{ fontFamily: 'Space Grotesk, sans-serif' }}
-                                >
-                                    Specifications
-                                </Link>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div className="col-md-4">
-                        <div
-                         className="box1 mt-4 rounded-top">
-                            <div className="box2 rounded-top" style={{ position: 'relative', width: '100%', height: '260px', overflow: 'hidden' }}>
-                                <SkeletonImage
-                                    src="/purgo.webp"
-                                    alt="FERRARI PUROSANGUE"
-                                    fill
-                                    sizes="(max-width: 767px) 100vw, 33vw"
-                                    style={{ objectFit: 'cover' }}
-                                    loading="lazy"
-                                />
-                            </div>
-
-                            <div className="box5 mt-4">
-                                <h3 className="text text-light mx-3" style={{ fontFamily: 'Orbitron, sans-serif' }}>
-                                    FERRARI PUROSANGUE
-                                </h3>
-                            </div>
-
-                            <div className="box4">
-                                <Link
-                                    href="/details/Ferraripurosangue"
-                                    className="btn btn-outline-primary mx-2 mb-3 fs-6 mt-3"
-                                    style={{ fontFamily: 'Space Grotesk, sans-serif' }}
-                                >
-                                    Specifications
-                                </Link>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div className="col-md-4">
-                        <div 
-                        className="box1 mt-4 rounded-top">
-                            <div className="box2 rounded-top" style={{ position: 'relative', width: '100%', height: '260px', overflow: 'hidden' }}>
-                                <SkeletonImage
-                                    src="/nf1.webp"
-                                    alt="FERRARI F1"
-                                    fill
-                                    sizes="(max-width: 767px) 100vw, 33vw"
-                                    style={{ objectFit: 'cover' }}
-                                    loading="eager"
-                                />
-                            </div>
-
-                            <div className="box5 mt-4">
-                                <h3 className="text text-light mx-3" style={{ fontFamily: 'Orbitron, sans-serif' }}>
-                                    FERRARI F1
-                                </h3>
-                            </div>
-
-                            <div className="box4">
-                                <Link
-                                    href="/details/FerrariF1"
-                                    className="btn btn-outline-primary mx-2 mb-3 fs-6 mt-3"
-                                    style={{ fontFamily: 'Space Grotesk, sans-serif' }}
-                                >
-                                    Specifications
-                                </Link>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div className="col-md-4">
-                        <div 
-                        className="box1 mt-4 rounded-top">
-                            <div className="box2 rounded-top" style={{ position: 'relative', width: '100%', height: '260px', overflow: 'hidden' }}>
-                                <SkeletonImage
-                                    src="/show.webp"
-                                    alt="FERRARI CILINDRI"
-                                    fill
-                                    sizes="(max-width: 767px) 100vw, 33vw"
-                                    style={{ objectFit: 'cover' }}
-                                    loading="eager"
-                                />
-                            </div>
-
-                            <div className="box5 mt-4">
-                                <h3 className="text text-light mx-3" style={{ fontFamily: 'Orbitron, sans-serif' }}>
-                                    FERRARI CILINDRI
-                                </h3>
-                            </div>
-
-                            <div className="box4">
-                                <Link
-                                    href="/details/FerrariCilindri"
-                                    className="btn btn-outline-primary mx-2 mb-3 fs-6 mt-3"
-                                    style={{ fontFamily: 'Space Grotesk, sans-serif' }}
-                                >
-                                    Specifications
-                                </Link>
-                            </div>
-                        </div>
-                    </div>
+                    ))}
                 </div>
             </div>
 
             <motion.div
-                initial={{ opacity: 0, y: 100 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.1, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+                initial={{ opacity: 0, y: 60 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, ease: 'easeOut' }}
+                viewport={{ once: true, amount: 0.1 }}
                 className="love5 mt-5 mb-1 container-fluid p-0"
                 style={{ backgroundColor: 'black', fontFamily: 'Orbitron, sans-serif', fontSize: '0.8rem' }}
             >
