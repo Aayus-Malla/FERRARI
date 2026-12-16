@@ -87,7 +87,7 @@ export default function sportscar() {
                         { src: "/v13.webp", alt: "LA FERRARI", href: "/details/Laferrari" },
                         { src: "/v8.webp", alt: "FERRARI SPIDER 448", href: "/details/Ferrarispider" },
                         { src: "/hybrid.webp", alt: "FERRARI URGO", href: "/details/Ferrariurgo" },
-                        { src: "/purgo.webp", alt: "FERRARI PUROSANGUE", href: "/details/Ferraripurosangue" },
+                        { src: "/j8.webp", alt: "FERRARI PUROSANGUE", href: "/details/Ferraripurosangue" },
                         { src: "/nf1.webp", alt: "FERRARI F1", href: "/details/FerrariF1" },
                         { src: "/show.webp", alt: "FERRARI CILINDRI", href: "/details/FerrariCilindri" },
                     ].map((car) => (
