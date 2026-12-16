@@ -134,11 +134,7 @@ export default function sportscar() {
                 </div>
             </div>
 
-            <motion.div
-                initial={{ opacity: 0, y: 60 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, ease: 'easeOut' }}
-                viewport={{ once: true, amount: 0.1 }}
+            <div
                 className="love5 mt-5 mb-1 container-fluid p-0"
                 style={{ backgroundColor: 'black', fontFamily: 'Orbitron, sans-serif', fontSize: '0.8rem' }}
             >
@@ -193,7 +189,7 @@ export default function sportscar() {
                         </div>
                     </div>
                 </div>
-            </motion.div>
+            </div>
         </>
     );
 }
