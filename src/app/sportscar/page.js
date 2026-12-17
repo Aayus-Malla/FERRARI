@@ -88,8 +88,8 @@ export default function sportscar() {
                         { src: "/v8.webp", alt: "FERRARI SPIDER 448", href: "/details/Ferrarispider" },
                         { src: "/hybrid.webp", alt: "FERRARI URGO", href: "/details/Ferrariurgo" },
                         { src: "/f50.webp", alt: "FERRARI PUROSANGUE", href: "/details/Ferraripurosangue" },
-                        { src: "/nf1.webp", alt: "FERRARI F1", href: "/details/FerrariF1" },
-                        { src: "/show.webp", alt: "FERRARI CILINDRI", href: "/details/FerrariCilindri" },
+                        { src: "/geto.webp", alt: "FERRARI F1", href: "/details/FerrariF1" },
+                        { src: "/j9.webp", alt: "FERRARI CILINDRI", href: "/details/FerrariCilindri" },
                     ].map((car) => (
                         <div className="col-md-4" key={car.href}>
                             <div className="box1 mt-4 rounded-top">

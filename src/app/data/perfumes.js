@@ -38,7 +38,7 @@ export const perfumeData = {
   },
   "FerrariF1": {
     subtitle: "F1 RACING",
-    image: "/nf1.webp",
+    image: "/geto.webp",
     width: 400,
     height: 300,
     title: "FERRARI F1",
@@ -47,7 +47,7 @@ export const perfumeData = {
   },
   "FerrariCilindri": {
     subtitle: "V12 ENGINE",
-    image: "/show.webp",
+    image: "/j9.webp",
     width: 400,
     height: 300,
     title: "FERRARI CILINDRI",
