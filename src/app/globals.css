@@ -71,12 +71,27 @@
   border-radius: 2px;
 }
 
-html,
-body{
-  background: linear-gradient(to right, #F3E8D3 0%, #F3E8D3 60%, #72152D 100%);
-  /* background-color: #1f0b10; */
+html {
+  background: #F3E8D3;
+}
+
+body {
+  background: linear-gradient(
+    to right,
+    #F3E8D3 0%,
+    #F3E8D3 60%,
+    #72152D 100%
+  );
+
+  min-height: 100%;
   overflow-x: clip;
 }
+
+/* html,
+body{
+  background: linear-gradient(to right, #F3E8D3 0%, #F3E8D3 60%, #72152D 100%);
+  overflow-x: clip;
+} */
 
 /* b container parts */
 @media (max-width: 767px){

@@ -10,7 +10,7 @@ export default function AboutUs(){
        <Navbar/>
 
         <motion.div
-        initial={{ opacity: 0, y: 100 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.1, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }} 
+        initial={{ opacity: 0, y: 100 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.1, ease: 'easeOut' }} viewport={{ once: true, amount: 0.1 }} 
         className='about'>
             <div className='row g-1'>
                 <div className='col-md-6'>
@@ -210,7 +210,7 @@ export default function AboutUs(){
             <div className='row'>
                 <div className='col-md-12'>
                     <motion.div 
-                    initial={{ opacity: 0, y: 100 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.1, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+                    initial={{ opacity: 0, y: 100 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.1, ease: 'easeOut' }} viewport={{ once: true, amount: 0.1 }}
                     className='about-mine1'>
                        <SkeletonImage src='/racing1.webp' alt='' fill loading='eager'/>
                     </motion.div>

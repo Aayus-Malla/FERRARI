@@ -25,7 +25,7 @@ export default function Homepage(){
     return(
         <>
             <motion.div
-            initial={{ opacity: 0, y: 150 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.2, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+            initial={{ opacity: 0, y: 150 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.2, ease: 'easeOut' }} viewport={{ once: true, amount: 0.1 }}
              className="ab1">
                 <div
                     ref={carouselRef}
@@ -83,7 +83,7 @@ export default function Homepage(){
                 <div className='row align-items-center'>
                     <div className='col-md-6'>
                         <motion.div
-                        initial={{ opacity: 0, x: -120 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+                        initial={{ opacity: 0, x: -120 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1, ease: 'easeOut' }} viewport={{ once: true, amount: 0.1 }}
                          className='a2'>
                             <h1 style={{fontFamily: 'Orbitron, sans-serif'}}>Welcome to Ferrari</h1>
                             <p className='mt-4 fw-bold' style={{fontFamily: 'Gruppo, sans-serif'}}>Experience the thrill of driving a Ferrari, where precision engineering meets unparalleled performance. Our collection of luxury sports cars is designed to ignite your passion for speed and style. Discover the perfect blend of power, elegance, and innovation that defines the Ferrari legacy.</p>
@@ -91,7 +91,7 @@ export default function Homepage(){
                     </div>
                     <div className='col-md-6'>
                         <motion.div
-                        initial={{ opacity: 0, x: 120 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+                        initial={{ opacity: 0, x: 120 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1, ease: 'easeOut' }} viewport={{ once: true, amount: 0.1 }}
                          className="mb-2" style={{ position: 'relative', width: '100%', height: '400px', borderRadius: '10px' }}>
                             <SkeletonImage
                                 src="/ferrari.webp"
@@ -110,7 +110,7 @@ export default function Homepage(){
                 <div className='row'>
                     <div className='col-md-6'>
                         <motion.div
-                        initial={{ opacity: 0, x: -120 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+                        initial={{ opacity: 0, x: -120 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1, ease: 'easeOut' }} viewport={{ once: true, amount: 0.1 }}
                          className='b1' style={{ position: 'relative', width: '100%', height: '400px', borderRadius: '10px' }}>
                            <SkeletonImage src="/f1.webp" alt="Ferrari" className='img-fluid' fill
                         style={{ objectFit: 'cover' }} sizes="(max-width: 768px) 100vw, 50vw" loading="eager"/>
@@ -119,7 +119,7 @@ export default function Homepage(){
 
                     <div className='col-md-6'>
                         <motion.div
-                        initial={{ opacity: 0, x: 120 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+                        initial={{ opacity: 0, x: 120 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1, ease: 'easeOut' }} viewport={{ once: true, amount: 0.1 }}
                          className='b2' style={{ position: 'relative', width: '100%', height: '400px', borderRadius: '10px' }}>
                             <SkeletonImage src="/f2.webp" alt="Ferrari" className='img-fluid' fill
                         style={{ objectFit: 'cover' }} sizes="(max-width: 768px) 100vw, 50vw" loading="lazy"/>
